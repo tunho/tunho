@@ -13,7 +13,7 @@
 불확실성 추정(uncertainty estimation), 분포 밖(OOD) 안전성, 도메인 적응을 중심으로,
 이를 **의료 AI** 응용으로 확장하는 데 관심이 있습니다.
 
-- 🔬 **연구 관심:** Pose Estimation · Uncertainty / OOD Safety · Domain Adaptation · Medical Imaging AI
+- 🔬 연구 관심: Computer Vision · Multimodal / Vision-Language · Physical AI · Uncertainty & Robustness
 - 📄 **KIISE 2026** 게재 확정 (accepted) — 스쿼트 자세 분석의 MC-Dropout 불확실성 추정 및 OOD 안전성 평가
 - 📝 **IEEE JBHI** 투고 준비 중 — 단안 자세추정 무릎각 오차의 잔차 보정 (MAE 13.74° → 8.47°, +38.4%)
 
