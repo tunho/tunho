@@ -1,49 +1,17 @@
-<h2 align="center">이준호 · Junho Lee</h2>
-<p align="center">
-  <b>Medical AI · Computer Vision Research · Undergraduate Researcher</b><br>
-  전북대학교 컴퓨터인공지능학부 (B.S. in Computer Science &amp; AI, 2027 예정)<br>
-  MacsLAB (Medical AI Laboratory) · 지도교수 이경수 (Kyungsu Lee)
-</p>
+# 이준호 · Junho Lee
 
----
+전북대학교 컴퓨터인공지능학부 MacsLAB 학부연구생입니다. 컴퓨터 비전과 의료 AI에 관심이 있습니다. 모델의 성능을 실험으로 검증하고, 연구 결과를 활용할 수 있는 소프트웨어를 만듭니다.
 
-### 👋 About
+**WACV 2027 본회의 채택 · 제1저자**
 
-단일 RGB 카메라 기반 인체 자세추정의 **신뢰성과 안전성**을 연구하는 학부연구생입니다.
-불확실성 추정(uncertainty estimation), 분포 밖(OOD) 안전성, 도메인 적응을 중심으로,
-이를 **의료 AI** 응용으로 확장하는 데 관심이 있습니다.
+*Learning When to Correct: Selective Calibration for Monocular Kinematics*
 
-- 🔬 연구 관심: Computer Vision · Multimodal / Vision-Language · Physical AI · Uncertainty & Robustness
-- 📄 **KIISE 2026** 게재 확정 (accepted) — 스쿼트 자세 분석의 MC-Dropout 불확실성 추정 및 OOD 안전성 평가
-- 📝 **IEEE JBHI** 투고 준비 중 — 단안 자세추정 무릎각 오차의 잔차 보정 (MAE 13.74° → 8.47°, +38.4%)
+스쿼트 무릎각의 원래 추정값과 보정값 중 하나를 프레임마다 선택했습니다. 82명 평가에서 macro MAE는 보정 전 12.54°, 항상 보정할 때 6.22°, 선택적으로 보정할 때 5.94°였습니다. [MacsLAB 연구 소개](https://jbnu.macs.or.kr/en/post/26-10-15-wacv2027-accepted/)
 
----
+### 공개 코드
 
-### 🧪 Selected Research &amp; Projects
+- 스쿼트 연구 — [KIISE KCC 2026 OOD 탐지 실험](https://github.com/tunho/kiise_paper_2026/tree/main/experiments) · [선행 무릎각 잔차 보정](https://github.com/tunho/squat-knee-residual-correction)
+- AFF 진단 보조 시스템 — [DICOM 뷰어](https://github.com/tunho/aff-diagnosis-system/blob/main/Diagnosis-System/src/components/ViewerCanvas.vue) · [모델 추론·서빙](https://github.com/tunho/aff-diagnosis-system/blob/main/backend/api/predict.py)
+- 갑상선 영양제 의사결정 지원 — [PubMed 검색과 규칙 엔진을 연결한 상담 코드](https://github.com/tunho/thyroid-supplement-cdss/blob/main/app/services/thyroid/orchestrator.py)
 
-| 분야 | 프로젝트 | 핵심 |
-|------|----------|------|
-| Pose · Uncertainty | **스쿼트 자세 분석 OOD 안전성 평가** | MC-Dropout 불확실성 추정 · OOD 안전성 · KIISE 2026 |
-| Pose · ML | **무릎각 잔차 보정 연구** | 4개 데이터셋(84명) LOSO/LODO · MAE −38.4% · JBHI 준비 중 |
-| Medical Imaging | **AFF 진단 시스템** | 의대 협업 · 대퇴골골절 검출 · DICOM 뷰어 · FastAPI 추론 서빙 |
-| Clinical AI | **갑상선 영양제 CDSS** | 결정론적 규칙 엔진 · 근거 추적 가능 · RAG/LLM 설명 생성 |
-
----
-
-### 🛠 Tech Stack
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikit-learn&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
-![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat&logo=vuedotjs&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-
-**Domain:** 의료영상(DICOM) · Pose Estimation · Uncertainty / OOD · CDSS · RAG/LLM
-
----
-
-### 📫 Contact
-
-📧 tjens2322@gmail.com &nbsp;·&nbsp; 🌐 [tunho.github.io](https://tunho.github.io)
+[한국어 포트폴리오](https://tunho.github.io/) · [English portfolio](https://tunho.github.io/en/) · [이메일](mailto:tjens2322@gmail.com)
